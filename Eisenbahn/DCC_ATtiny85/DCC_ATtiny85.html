@@ -14,7 +14,7 @@
             <h1 class="titel">DCC Funktionsdecoder mit ATtiny85</h1>
 
             <div class="toc">
-                <strong>Inhalt:</strong>
+                <strong>Seiten Inhalt:</strong>
                 <ul>
                     <li><a href="#voraussetzungen">Voraussetzungen</a></li>
                     <li><a href="#decoder1">DCC Funktionsdecoder mit fester DCC Adresse</a></li>
@@ -68,8 +68,7 @@
             <br> den Inhalt von für ATTinyCore-1.5.2.zip nach /home/xxx/Arduino/hardware/ATTinyCore-1.5.2 kopieren.
             <br><br> Nach dem Neustart der Arduino IDE ist das Board: <em>"ATtiny85 (Micronucleus / DigiSpark)"</em> auswählbar.
             <br><br> nun nur noch in die Bibliotheksverwaltung: suche nach "nmra" und installiere: <em>NmraDcc</em> von Alex Shepherd, Wolfgang Kuffer, ... V2.0.17
-            <br><br>
-            </p> 
+            <br><br></p> 
 <hr>
 
             <h3 id="decoder1">DCC Funktionsdecoder mit fester DCC Adresse und 4 Ausgängen</h3>            
@@ -81,7 +80,7 @@
             <br> nur die DCC-Adresse "This_Decoder_Address" anpassen und mit der Arduino IDE, auch im eingelöteten Zustand, zum ATtiny85 hochladen
             <br> Beleuchtung für ein Zug mit 3 Wagons: 
             <br> 1. Wagon 4 x LED's Schalten mit F0, F1, F2, F3<br> 2. Wagon 4 x LED's Schalten mit F0, F4, F5, F6<br> 3. Wagon 4 x LED's Schalten mit F0, F7, F8, F9
-            <br> <br></p>
+            <br><br></p>
 <hr>            
             <h3 id="decoder2">DCC Funktionsdecoder mit fester DCC Adresse und 4 Ausgängen und Fahrtrichtungserkennung:</h3>    
             <p> oder Sketch für den ATtiny85 DCC Funktionsdecoder <em> mit Fahrtrichtungserkennung </em>  <a href="DCC_DecoderRichtung.zip" target="_blank" title="DCC_DecoderRichtung.zip">DCC_DecoderRichtung.zip</a> <span style="font-size:7pt">(Stand: 08.2025)</span>
@@ -90,18 +89,15 @@
             <br> F2 Taste schaltet Wagenbeleuchtung LED2
             <br> F3 Taste schaltet die Rückfahrt LED (richtungsabhängig)
             <br> F7 Taste lässt die Beleuchtung flackern.
-            </p>
+            <br><br></p>
 <hr>
             <h3 id="decoder4"> DCC Funktionsdecoder mit CV-Schreiben und 4 Ausgängen</h3>            
             <p> oder ein Sketch von Michael Hochmuth für den ATtiny85 DCC Funktionsdecoder um die CV Programmierung erweitert, 
                 CV's blind auf dem Programmiergleis (PT) schreiben  
                 <a href="DCC_FunctionDecoder_4Port.zip" target="_blank" title="DCC_FunctionDecoder_4Port.zip">DCC_FunctionDecoder_4Port.zip</a> <span style="font-size:7pt">(Stand 04.2026)</span>
           
-            
-            
             <br> Es wird auf seinen Seiten: <a target="_blank" href="https://simandit.de/simwiki/doku.php?id=modellbahn:umbauten:dcc-dekoder">"Michaels Wiki-Seite"</a>
-                 und <a target="_blank" href="https://github.com/Sim-59/ATtiny-DCC-Function-Decoder">"Michaels GitHub-Seite"</a> aktualisiert.
-                        
+                 und <a target="_blank" href="https://github.com/Sim-59/ATtiny-DCC-Function-Decoder">"Michaels GitHub-Seite"</a> aktualisiert.        
             </p>
             <p>  CV1 - DCC Adresse, default 3
             <br> CV8 - Schreiben darauf erzeugt ein Reset auf Default-Einstellungen
@@ -117,7 +113,7 @@
             <br> F1 Taste schaltet Wagenbeleuchtung LED1 und auch die on Board LED
             <br> F2 Taste schaltet Wagenbeleuchtung LED2
             <br> F3 Taste schaltet die Rückfahrt LED (richtungsabhängig)
-            <br><br> </p>
+            <br><br></p>
 
 <hr>
             <h3 id="decoder3"> DCC Funktionsdecoder mit CV-Programmierung und 3 Ausgängen</h3>
@@ -125,9 +121,8 @@
             <a class="bild45" href="ATtiny85_DCC_Decoder_schematic_ACK.jpg" target="_blank" title="ATtiny85_DCC_Decoder_schematic_ACK.jpg"><img src="ATtiny85_DCC_Decoder_schematic_ACK.jpg" class="bild45"  alt="ATtiny85_DCC_Decoder_schematic_ACK.jpg"></a>
             </p>
             <p>  ein Sketch für den <em>ATtiny85 DCC Funktionsdecoder mit CV Schreiben und Lesen</em> auf dem Programmiergleis (PT)<a href="DCC_FunctionDecoder_3Port-ACK.zip" target="_blank" title="DCC_FunctionDecoder_3Port-ACK.zip">DCC_FunctionDecoder_3Port-ACK.zip</a> <span style="font-size:7pt">(Stand: 04.2026)</span>
-           
 
-           <br> (3 x Schalten, Fahrt richtungsabhängig).
+            <br> (3 x Schalten, Fahrt richtungsabhängig).
             <br> Dieses Sketch wurde von Michael Hochmuth um die CV Programmierung erweitert, 
             <br> es wird auf seinen Seiten aktualisiert: <a target="_blank" href="https://simandit.de/simwiki/doku.php?id=modellbahn:umbauten:dcc-dekoder">"Michaels Wiki-Seite"</a>
                  und <a target="_blank" href="https://github.com/Sim-59/ATtiny-DCC-Function-Decoder">"Michaels GitHub-Seite"</a>
@@ -146,9 +141,8 @@
             <br> F0 Taste schaltet die Front LED (richtungsabhängig)
             <br> F1 Taste schaltet Wagenbeleuchtung und auch die on Board LED
             <br> F3 Taste schaltet die Rückfahrt LED (richtungsabhängig)
-            <br><br> </p>
+            <br><br></p>
 <hr>
-
             <h3 id="weichendecoder"> DCC Weichendecoder für zwei Weichen mit Rückmelder</h3>
             <p> auch manuelles Verstellen der Weiche wird erkannt, die Weichenstellung über den S88-N Rückmelde Bus an Rocrail gemeldet und im Gleisplan angezeigt</p>
             <p>             
@@ -167,7 +161,7 @@
             <br> 
             <br> meine Konfiguration des ATtiny85 Weichendecoder in Rocrail siehe ab Seite 45  
 			<br><a href="../Rocrail/My_Rocrail_Z21_Konfig.pdf" target="_blank" title="My Rocrail Z21 Konfiguration">Rocrail Z21 Konfiguration.pdf</a>          
-            <br><br> </p>
+            <br><br></p>
             
 <hr>
             <h3 id="bootloader">Bootloader update Optional:</h3> 
@@ -177,7 +171,7 @@
             <br> in das Verzeichnis nach ...<em>\micronucleus-firmware-2.6.0\utils\ </em> wechseln und  <em> 1_Upgrade-t85_entry_on_powerOn_activePullup_fastExit_noLED.cmd</em> ausführen. 
             <br> Nun wird man aufgefordert den ATtiny85 an einen USB-Anschluss anzustecken, (auch im eingelöteten Zustand),
             <br> anschließend wird die Bootloader Firmware <em> upgrade-t85_entry_on_powerOn_activePullup_fastExit_noLED.hex </em> auf Version 2.6 aktualisiert.
-            <br> <br> </p> 
+            <br><br></p> 
 <hr>
             <h3 id="fehlerbehebung">Probleme - Fehlerbehebung (Windows & Linux)</h3>
             <p><span style="font-size:10pt">Hinweis zu Windows 10: 
@@ -197,9 +191,8 @@
             <br> sudo wget https://raw.githubusercontent.com/micronucleus/micronucleus/refs/heads/master/commandline/49-micronucleus.rules           
             </p>
             <p> Hinweis zum <em>ATtiny85 mit USB-C</em>, am Ausgang P3 muss für die 4 Port Variante mindestens ein 1.5K Widerstand verwendet werden, sonst leuchtet diese LED leicht permanent und der Decoder kann nicht initialisiert, gesteuert werden!  
-            <br> <br></p>
+            <br><br></p>
 <hr>
-
             <h3 id="links">Hier weiterführende Information zu Digispark ATtiny85</h3>
             <ul class="ulist">
               <li><a target="_blank" href="https://wolles-elektronikkiste.de/attiny-mit-arduino-code-programmieren ">Wolles-Elektronikkiste.de </a> ATtiny mit Arduino Code programmieren</li>
